@@ -34,7 +34,8 @@ As a user, I want to adjust my following player list. So that, I can update play
 
 ## Sequence Diagram for User Story 11
 11- As a user, I want to display player list. So that, I can see all players and discover players to be interested.
-![Uploading Untitled Diagram-Page-1.drawio.png…]()
+![Untitled Diagram-Page-1 drawio](https://user-images.githubusercontent.com/115632489/203565533-63b1c3a2-513d-41ec-9983-8a34741565b9.png)
+
 
 
 
