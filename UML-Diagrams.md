@@ -1,6 +1,8 @@
 # Use Case Diagram
 ![last_usecase](https://user-images.githubusercontent.com/78129426/203544427-9935df99-bde0-45fe-99a6-0a96cf7e2204.png)
 
+### Yavuz Berkay Altınok - 28301
+
 ## Sequence Diagram for User Story 19
 19- As a user I want to edit my profile. So that, I can keep my information up to date.
 ![Sequence diagram](https://user-images.githubusercontent.com/78129426/203544543-f6064df2-a926-47d2-93ab-0f357e6e7571.png)
@@ -8,3 +10,15 @@
 ## Sequence Diagram for Heroku to Railway
 I changed the remote server from Heroku to Railway.
 ![heroku_to_railway](https://user-images.githubusercontent.com/78129426/203545277-de7652c1-8694-4033-b186-4c72e32aa460.png)
+
+
+### Cemal Turgut - 26842
+
+## Sequence Diagram for User Story 1
+As a user, I want to be able to change my password. So that, I can be ensure about my account's safety
+![userstory1 drawio](https://user-images.githubusercontent.com/94913993/203557816-16b491d8-fafa-45d0-a367-60e3d58a9b9c.png)
+
+## Sequence Diagram for User Story 29
+As a user, I want to add and adjust my profile picture. So that, I can introduce myself better.
+![userstory29 drawio](https://user-images.githubusercontent.com/94913993/203558000-02c6d28c-11b5-4d52-9877-0668fe26bcd4.png)
+
