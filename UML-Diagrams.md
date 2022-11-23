@@ -23,6 +23,8 @@ As a user, I want to add and adjust my profile picture. So that, I can introduce
 ![userstory29 drawio](https://user-images.githubusercontent.com/94913993/203558000-02c6d28c-11b5-4d52-9877-0668fe26bcd4.png)
 
 # Irmak Özügüzel - 28258
+
+## Sequence Diagram for User Story 24
 As a user, I want to search for a specific player and see his stats. So that, I can get information of specific players in a practical way.
 [userstory24_28258_Team22.pdf](https://github.com/SU-CS308-22FA/Team22_Futboss_2/files/10076096/userstory24_28258_Team22.pdf)
 
@@ -34,8 +36,7 @@ As a user, I want to adjust my following player list. So that, I can update play
 
 ## Sequence Diagram for User Story 11
 11- As a user, I want to display player list. So that, I can see all players and discover players to be interested.
-![Untitled Diagram-Page-1 drawio](https://user-images.githubusercontent.com/115632489/203565533-63b1c3a2-513d-41ec-9983-8a34741565b9.png)
-
+![Uploading Untitled Diagram-Page-1.drawio.png…]()
 
 
 
