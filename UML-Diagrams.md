@@ -22,9 +22,21 @@ As a user, I want to be able to change my password. So that, I can be ensure abo
 As a user, I want to add and adjust my profile picture. So that, I can introduce myself better.
 ![userstory29 drawio](https://user-images.githubusercontent.com/94913993/203558000-02c6d28c-11b5-4d52-9877-0668fe26bcd4.png)
 
-# Sequence Diagram for User Story 24
+# Irmak Özügüzel - 28258
 As a user, I want to search for a specific player and see his stats. So that, I can get information of specific players in a practical way.
 [userstory24_28258_Team22.pdf](https://github.com/SU-CS308-22FA/Team22_Futboss_2/files/10076096/userstory24_28258_Team22.pdf)
+
+# Osman Emre Bilen - 26469
+
+## Sequence Diagram for User Story 17
+As a user, I want to adjust my following player list. So that, I can update players who are interested by me.
+![Untitled Diagram-Page-2 drawio](https://user-images.githubusercontent.com/115632489/203564882-f3393837-60d7-4e5c-96ae-8fee83e81b0c.png)
+
+## Sequence Diagram for User Story 11
+11- As a user, I want to display player list. So that, I can see all players and discover players to be interested.
+![Uploading Untitled Diagram-Page-1.drawio.png…]()
+
+
 
 
 
