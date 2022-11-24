@@ -26,7 +26,8 @@ As a user, I want to add and adjust my profile picture. So that, I can introduce
 
 ## Sequence Diagram for User Story 24
 As a user, I want to search for a specific player and see his stats. So that, I can get information of specific players in a practical way.
-[userstory24_28258_Team22.pdf](https://github.com/SU-CS308-22FA/Team22_Futboss_2/files/10083760/userstory24_28258_Team22.pdf)
+[irmakozuguzel_28258_userstorydiagram.pdf](https://github.com/SU-CS308-22FA/Team22_Futboss_2/files/10083786/irmakozuguzel_28258_userstorydiagram.pdf)
+
 
 
 ## Sequence Diagram for User Story 7
