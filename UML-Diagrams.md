@@ -31,7 +31,8 @@ As a user, I want to search for a specific player and see his stats. So that, I 
 
 ## Sequence Diagram for User Story 7
 As an admin, I want to add or delete players to the system. So that, I can keep the player database up to date.
-[userstory24_28258_Team22.pdf](https://github.com/SU-CS308-22FA/Team22_Futboss_2/files/10076096/userstory24_28258_Team22.pdf)
+[userstory7_28258_Team22.pdf](https://github.com/SU-CS308-22FA/Team22_Futboss_2/files/10083770/userstory7_28258_Team22.pdf)
+
 
 # Osman Emre Bilen - 26469
 
